@@ -53,7 +53,7 @@
 - [Tiller Money](https://www.tillerhq.com/) - A service that imports financial transactions into Google Sheets.
 - [Tricount](https://www.tricount.com/) - A mobile app that helps group of people share expenses.
 - [YNAB](https://www.youneedabudget.com/) - A multi-platform personal budgeting program based on the envelope method.
-- [Paycheck Brief](https://paycheckbrief.github.io/) - Free paycheck and tax calculators: take-home pay after federal, FICA and state tax, with the official source named on each page.
+- [Paycheck Brief](https://paycheckbrief.com/) - Free paycheck and tax calculators: take-home pay after federal, FICA and state tax, with the official source named on each page.
 
 ## License
 
