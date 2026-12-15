@@ -47,6 +47,7 @@
 - [Xoom](https://www.xoom.com/)
 
 ### Tools
+- [CinchDollars Free Financial Calculators](https://www.cinchdollars.com/tools) - Free, zero-login browser tools for side-hustle hourly ROI, savings-to-cashout planning, and PayPal/Payoneer/Stripe/UPI payout fee comparison.
 
 - [Ghostfolio](https://github.com/ghostfolio/ghostfolio/) - A web-based open source wealth management software.
 - [Mint](https://www.mint.com/) - A web-based personal financial management service for US and Canada.
