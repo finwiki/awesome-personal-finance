@@ -53,6 +53,7 @@
 - [Tiller Money](https://www.tillerhq.com/) - A service that imports financial transactions into Google Sheets.
 - [Tricount](https://www.tricount.com/) - A mobile app that helps group of people share expenses.
 - [YNAB](https://www.youneedabudget.com/) - A multi-platform personal budgeting program based on the envelope method.
+- [Overdraft Apps US cash advance fee directory](https://overdraftapps.com/data/cash-advance-apps.json) - Open JSON/CSV of US cash advance app fees and limits (independent publisher; not a lender).
 
 ## License
 
