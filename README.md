@@ -52,6 +52,7 @@
 - [Mint](https://www.mint.com/) - A web-based personal financial management service for US and Canada.
 - [Tiller Money](https://www.tillerhq.com/) - A service that imports financial transactions into Google Sheets.
 - [Tricount](https://www.tricount.com/) - A mobile app that helps group of people share expenses.
+- [Tukit 50/30/20 Budget Calculator](https://tukit.com.ar/en/tools/50-30-20-budget-calculator/) - A free browser calculator that splits take-home pay into needs, wants and savings (also in Spanish).
 - [YNAB](https://www.youneedabudget.com/) - A multi-platform personal budgeting program based on the envelope method.
 
 ## License
