@@ -47,6 +47,7 @@
 - [Xoom](https://www.xoom.com/)
 
 ### Tools
+- [401kCalc](https://401kcalc.net/) - Free US 401(k) retirement calculator with 2026 & 2027 IRS contribution limits, employer match, and Roth vs Traditional comparisons.
 
 - [Ghostfolio](https://github.com/ghostfolio/ghostfolio/) - A web-based open source wealth management software.
 - [Mint](https://www.mint.com/) - A web-based personal financial management service for US and Canada.
