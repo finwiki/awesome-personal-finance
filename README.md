@@ -48,6 +48,7 @@
 
 ### Tools
 
+- [50/30/20 Budget Calculator](https://z-ax.com/expensetracker/) - A free browser calculator that splits monthly take-home pay into needs, wants and savings and shows which bucket is over budget.
 - [Ghostfolio](https://github.com/ghostfolio/ghostfolio/) - A web-based open source wealth management software.
 - [Mint](https://www.mint.com/) - A web-based personal financial management service for US and Canada.
 - [Tiller Money](https://www.tillerhq.com/) - A service that imports financial transactions into Google Sheets.
